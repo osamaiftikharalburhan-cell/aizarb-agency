@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Footer from '../../../components/Footer';
 import BrowserFrame from '../../../components/work/BrowserFrame';
-import { CategoryTag, LiveDemoLink } from '../../../components/work/ProjectParts';
+import { CategoryTag } from '../../../components/work/ProjectParts';
 import { PROJECTS, getProject, type ProjectScreenshot } from '../../../data/projects';
 
 /** Pages are prerendered, so this runs at build time: only screenshots present in /public are shown. */
@@ -66,7 +66,6 @@ export default async function CaseStudyPage({ params }: Props) {
             {project.title}
           </h1>
           <p className="m-0 max-w-[760px] text-lg leading-relaxed text-soft sm:text-xl">{project.summary}</p>
-          <LiveDemoLink project={project} className="self-start" />
         </header>
 
         {/* Hero screenshot */}
